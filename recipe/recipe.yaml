@@ -1,6 +1,6 @@
 context:
   name: certbot-dns-ovh
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: certbot-dns-ovh
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-ovh/certbot_dns_ovh-${{ version }}.tar.gz
-  sha256: b655018f80fc70ea86c20780bff1fafe193ac0ba6189e540a4eb932db73f2c60
+  sha256: 90bbb5db7dd9e1b669fdd1d051e40b574ea2a91ec76542a2619c3264c4dcf36f
 
 build:
   noarch: python
